@@ -1,40 +1,78 @@
 # Hi, I'm Prasiddh Polara 👋
 
-### Aspiring AI/ML Engineer | BSc IT Student
+### BSc IT Student | Aspiring AI/ML Engineer
 
-I'm currently pursuing a Bachelor of Science in Information Technology at Veer Narmad South Gujarat University (VNSGU).
+I'm currently pursuing a Bachelor of Science in Information Technology at Veer Narmad South Gujarat University (VNSGU), India.
 
-I'm interested in Artificial Intelligence, Machine Learning, and Data Science. I'm building my technical foundation through continuous learning and practical projects.
+I have an academic and practical background in programming, web development, and database management. I'm now focusing on building my foundation in Python, Data Analysis, Artificial Intelligence, and Machine Learning.
 
 ## 🚀 About Me
 
 - 🎓 BSc IT Student at VNSGU
-- 💻 Interested in AI, Machine Learning and Data Science
-- 🌱 Currently learning Python, Pandas and Machine Learning fundamentals
-- 📊 Interested in Data Analysis and practical problem-solving
-- 🎯 Working towards becoming an AI/ML Engineer
+- 🤖 Aspiring AI/ML Engineer
+- 🐍 Learning Python and Data Analysis
+- 🌱 Exploring Machine Learning fundamentals
+- 💻 Background in Web Development and Database Management
+- 🎯 Interested in building practical software and AI-powered applications
 
 ## 🛠️ Technical Skills
 
-**Programming:** Python, JavaScript, C, C++
+**Programming Languages**
+- Python
+- C
+- C++
+- JavaScript
 
-**Data Analysis:** Pandas, Matplotlib
+**AI & Data Analysis**
+- Pandas
+- Matplotlib
+- Data Analysis
 
-**Web Development:** HTML, CSS, React.js, Tailwind CSS
+**Web Development**
+- HTML
+- CSS
+- Tailwind CSS
+- React.js
+- PHP
+- Node.js
 
-**Tools:** Git, GitHub, VS Code
+**Database Management**
+- MySQL
+- Oracle
+- MongoDB
+- SQL
+
+**Other Technologies**
+- C# .NET
+- Git
+- GitHub
+- VS Code
+
+## 📚 Academic Background
+
+Bachelor of Science in Information Technology – VNSGU
+
+Relevant coursework:
+- Object-Oriented Programming
+- Data Structures
+- Database Management Systems
+- Advanced Relational Database Management
+- Software Engineering
+- Operating Systems
+- Web Development
+- Cloud Computing
 
 ## 📂 Featured Projects
 
 ### 1. Student Performance Data Analysis
-A Python project exploring student academic performance using Pandas and Matplotlib.
+Analysed student academic performance using Python, Pandas, and Matplotlib.
 
-[View Project](https://github.com/prasiddhpolara/student-performance-data-analysis)
+[View Repository](https://github.com/prasiddhpolara/student-performance-data-analysis)
 
 ### 2. Gemini Clone
-A chatbot application built using React, Vite and the Gemini API.
+Built a chatbot application using React, Vite, and the Gemini API.
 
-[View Project](https://github.com/prasiddhpolara/gemini-clone)
+[View Repository](https://github.com/prasiddhpolara/gemini-clone)
 
 ## 📫 Connect With Me
 
@@ -43,5 +81,4 @@ A chatbot application built using React, Vite and the Gemini API.
 
 ---
 
-*Learning consistently. Building practically. Growing towards AI/ML.*
-
+*Learning consistently. Building practically. Growing towards AI/ML Engineering.*
