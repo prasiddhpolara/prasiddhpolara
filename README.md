@@ -1,78 +1,88 @@
 # Hi, I'm Prasiddh Polara 👋
 
-### BSc IT Student | Aspiring AI/ML Engineer
+### Aspiring AI/ML Engineer | BSc IT Student
 
-I'm currently pursuing a Bachelor of Science in Information Technology at Veer Narmad South Gujarat University (VNSGU), India.
+I'm pursuing a Bachelor of Science in Information Technology at Veer Narmad South Gujarat University (VNSGU), India.
 
-I have an academic and practical background in programming, web development, and database management. I'm now focusing on building my foundation in Python, Data Analysis, Artificial Intelligence, and Machine Learning.
+My primary interest is Artificial Intelligence, Machine Learning, and Data Science. I enjoy learning new technologies and building practical projects.
+
+I also have a background in Full-Stack Web Development, which helps me understand how to develop and integrate applications.
 
 ## 🚀 About Me
 
 - 🎓 BSc IT Student at VNSGU
 - 🤖 Aspiring AI/ML Engineer
 - 🐍 Learning Python and Data Analysis
-- 🌱 Exploring Machine Learning fundamentals
-- 💻 Background in Web Development and Database Management
-- 🎯 Interested in building practical software and AI-powered applications
+- 📊 Exploring Pandas and Matplotlib
+- 💻 Background in Full-Stack Web Development
+- 🌱 Currently strengthening my Machine Learning fundamentals
+- 🎯 Interested in building practical AI-powered applications
 
 ## 🛠️ Technical Skills
 
-**Programming Languages**
+### Artificial Intelligence & Data Analysis
 - Python
-- C
-- C++
-- JavaScript
-
-**AI & Data Analysis**
 - Pandas
 - Matplotlib
 - Data Analysis
 
-**Web Development**
+### Programming Languages
+- C
+- C++
+- JavaScript
+- Python
+
+### Web Development
 - HTML
 - CSS
 - Tailwind CSS
 - React.js
-- PHP
 - Node.js
+- PHP
 
-**Database Management**
-- MySQL
+### Database Management
 - Oracle
 - MongoDB
 - SQL
 
-**Other Technologies**
+### Other Technologies
 - C# .NET
 - Git
 - GitHub
 - VS Code
 
-## 📚 Academic Background
+## 📚 Academic Foundations
 
-Bachelor of Science in Information Technology – VNSGU
-
-Relevant coursework:
 - Object-Oriented Programming
-- Data Structures
 - Database Management Systems
-- Advanced Relational Database Management
-- Software Engineering
-- Operating Systems
+- Relational Database Management
 - Web Development
-- Cloud Computing
+- Programming Fundamentals
 
 ## 📂 Featured Projects
 
 ### 1. Student Performance Data Analysis
-Analysed student academic performance using Python, Pandas, and Matplotlib.
 
-[View Repository](https://github.com/prasiddhpolara/student-performance-data-analysis)
+A Python data analysis project exploring student academic performance using Pandas and Matplotlib.
+
+**Technologies:** Python, Pandas, Matplotlib
+
+[View Project](https://github.com/prasiddhpolara/student-performance-data-analysis)
 
 ### 2. Gemini Clone
-Built a chatbot application using React, Vite, and the Gemini API.
 
-[View Repository](https://github.com/prasiddhpolara/gemini-clone)
+A chatbot application built using React, Vite, and the Gemini API.
+
+**Technologies:** React.js, JavaScript, Vite, Gemini API
+
+[View Project](https://github.com/prasiddhpolara/gemini-clone)
+
+## 🌱 Currently Learning
+
+- Python for Data Science
+- Exploratory Data Analysis
+- Machine Learning Fundamentals
+- Data Preprocessing
 
 ## 📫 Connect With Me
 
@@ -81,4 +91,4 @@ Built a chatbot application using React, Vite, and the Gemini API.
 
 ---
 
-*Learning consistently. Building practically. Growing towards AI/ML Engineering.*
+⭐ Learning consistently. Building practically. Growing towards AI/ML Engineering.
